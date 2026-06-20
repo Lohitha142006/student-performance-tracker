@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🎓 Student Performance Tracker</h1>
+
+<div class="card">
+    <a href="/"><button>Home</button></a>
+    <a href="/add_student"><button>Add Student</button></a>
+    <a href="/add_grade"><button>Add Grade</button></a>
+    <a href="/export"><button>Export</button></a>
+</div>
+
+{% with messages = get_flashed_messages() %}
+{% if messages %}
+<div class="card">
+{% for msg in messages %}
+<p>✔ {{ msg }}</p>
+{% endfor %}
+</div>
+{% endif %}
+{% endwith %}
+
+{% block content %}{% endblock %}
+
+</div>
+
+</body>
+</html>

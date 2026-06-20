@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Topper - {{ subject }}</h2>
+
+<div class="card">
+{% if topper %}
+<p>{{ topper[0] }} - {{ topper[1] }}</p>
+{% endif %}
+</div>
+
+{% endblock %}

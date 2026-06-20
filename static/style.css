@@ -1,0 +1,62 @@
+html, body {
+    margin:0;
+    padding:0;
+    font-family:Arial;
+    color:white;
+
+    background: linear-gradient(-45deg,#0b1020,#1a0b2e,#001b2e,#0b1b2a);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+h1{ text-align:center; color:#00f5ff; }
+
+.card{
+    background:rgba(255,255,255,0.06);
+    padding:15px;
+    margin:15px 0;
+    border-radius:12px;
+}
+
+button{
+    background:linear-gradient(90deg,#00f5ff,#a855f7);
+    border:none;
+    padding:10px 15px;
+    margin:5px;
+    border-radius:10px;
+    color:black;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#00f5ff;
+    color:black;
+    padding:10px;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+input{
+    padding:10px;
+    margin:5px;
+}

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Student Details</h2>
+
+{% if data and data.student %}
+
+<div class="card">
+<p>Name: {{ data.student.name }}</p>
+<p>Roll: {{ data.student.roll_number }}</p>
+<p>Average: {{ data.average }}</p>
+</div>
+
+{% if data.grades %}
+
+<table>
+<tr>
+<th>Subject</th>
+<th>Marks</th>
+<th>Action</th>
+</tr>
+
+{% for g in data.grades %}
+<tr>
+<td>{{ g.subject }}</td>
+<td>{{ g.marks }}</td>
+<td>
+<a href="/delete_grade/{{ g.id }}"><button>Delete</button></a>
+</td>
+</tr>
+{% endfor %}
+</table>
+
+{% endif %}
+
+{% else %}
+<div class="card">Student not found</div>
+{% endif %}
+
+{% endblock %}

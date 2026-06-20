@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Students</h2>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Roll</th>
+<th>Action</th>
+</tr>
+
+{% for s in students %}
+<tr>
+<td>{{ s.name }}</td>
+<td>{{ s.roll_number }}</td>
+<td>
+<a href="/student/{{ s.roll_number }}"><button>View</button></a>
+<a href="/delete_student/{{ s.id }}"><button>Delete</button></a>
+</td>
+</tr>
+{% endfor %}
+</table>
+
+<h2>🔥 Bonus Analytics</h2>
+
+<div class="card">
+<a href="/topper/Math"><button>Math Topper</button></a>
+<a href="/topper/Science"><button>Science Topper</button></a>
+<a href="/class_average/Math"><button>Math Avg</button></a>
+<a href="/class_average/Science"><button>Science Avg</button></a>
+</div>
+
+{% endblock %}
